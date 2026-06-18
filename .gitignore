@@ -6,9 +6,9 @@ __pycache__/
 dist/
 build/
 
-# Local config (commit *.example.json only)
-config.json
-profile.json
+# Local config at project root (commit *.example.json only)
+/config.json
+/profile.json
 data/*
 !data/.gitkeep
 

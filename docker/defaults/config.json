@@ -1,0 +1,37 @@
+{
+  "search_url": "https://hiring.cafe/?searchState=%7B%22searchQuery%22%3A%22DevOps%20Kubernetes%22%2C%22dateFetchedPastNDays%22%3A2%2C%22securityClearances%22%3A%5B%22None%22%5D%7D",
+  "skip_promoted": true,
+  "min_yearly_salary": null,
+  "preferred_workplace_types": ["Remote", "Hybrid"],
+  "notify": {
+    "macos_notifications": false,
+    "open_apply_links_in_browser": false,
+    "max_links_to_open": 5
+  },
+  "resume": {
+    "enabled": true,
+    "resume_dir": "/resume",
+    "base_yaml": "samanth_nagulapally.yaml",
+    "templates": {
+      "default": "samanth_nagulapally.yaml",
+      "gcp": "samanth_nagulapallygoogle.yaml",
+      "manager": "samanth_nagulapallym.yaml"
+    },
+    "output_dir": "/data/resumes",
+    "context_file": "context/resume_tailoring_context.md",
+    "ats_optimize": true,
+    "auto_prepare_for_new_jobs": true,
+    "rendercv_path": "rendercv"
+  },
+  "apply": {
+    "enabled": true,
+    "dry_run": false,
+    "max_applications_per_run": 10,
+    "supported_ats": ["greenhouse", "lever", "ashby"],
+    "headless": true,
+    "pause_before_submit": true
+  },
+  "schedule": {
+    "interval_hours": 4
+  }
+}
