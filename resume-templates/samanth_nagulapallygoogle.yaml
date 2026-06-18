@@ -1,0 +1,119 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.5/schema.json
+cv:
+  name: Samanth Nagulapally
+  location: Reston, VA, USA (Open to Relocation)
+  email: samanth_nagulapally@outlook.com
+  phone: '+1-704-807-4241'
+  headline: Senior DevOps Engineer | AWS | IaC | Kubernetes
+  sections:
+    summary:
+      - Senior Cloud & Infrastructure Engineer with 10+ years of experience designing, automating, and delivering scalable GCP and multi-cloud Kubernetes platforms for mission-critical and AI/ML workloads.
+      - Expert in Google Kubernetes Engine (GKE), Terraform, GitOps, cloud networking, and GPU-accelerated MLOps infrastructure. Proven success in customer-facing technical delivery, infrastructure migrations, security/compliance implementations, and solution architecture in regulated environments.
+      - Strong background in Python automation, Linux systems, observability, and enabling high-performance AI/ML training and inference on GPU/TPU clusters.
+    experience:
+      - company: ITRysources (Client FreddieMac)
+        position: Sr. Platform Engineer / DevOps Engineer
+        start_date: '2023-02'
+        end_date: present
+        location: McLean, VA, USA
+        highlights:
+          - Designed and delivered secure, scalable GCP and AWS Kubernetes platforms using Terraform for multi-environment (dev/test/prod) financial workloads, ensuring high availability and fault tolerance.
+          - Led Kubernetes security implementation including RBAC, Workload Identity, Network Policies, Pod Security Standards, and Policy-as-Code using OPA/Gatekeeper
+          - Implemented end-to-end GitOps CI/CD pipelines (ArgoCD, GitHub Actions, Jenkins) with HashiCorp Vault secrets management and automated security scanning.
+          - Built comprehensive observability solutions with Prometheus, Grafana, CloudWatch, and Cloud Logging, significantly reducing MTTD and MTTR.
+          - Provided technical leadership and consulting to engineering teams on platform operations, disaster recovery, and change management in compliance-heavy environments.
+      - company: Asurion 
+        position: Software Engineer 3 / Platform Engineer
+        start_date: '2022-01'
+        end_date: '2023-02'
+        location: Herndon, VA, USA
+        highlights:
+          - Implemented dynamic routing, load balancing, and security policies using Ingress Controllers and Network Policies on large-scale Kubernetes platforms
+          - Provisioned and maintained secure Linux infrastructure using Terraform, automating security patches, vulnerability management, and upgrades
+          - Deployed GitOps CI/CD pipelines with ArgoCD and GitHub Actions, enforcing HashiCorp Vault secrets management and compliance controls
+          - Collaborated with development and security teams to integrate security into CI/CD pipelines (DevSecOps) using Python and shell scripting
+      - company: Kubernetes GPU Lab for Machine Learning Operations (Personal / Research Project)
+        position: Platform Engineer
+        start_date: '2025-01'
+        end_date: present
+        location: Herndon, VA, USA
+        highlights:
+          - Architected and operated a production-grade GPU-accelerated Kubernetes cluster for distributed ML model training and inference using GKE-compatible tools, Terraform, Ansible, and Helm.
+          - Implemented MLOps GitOps pipelines (ArgoCD) with GPU scheduling (NVIDIA device plugins), monitoring (Prometheus/Grafana), and zero-trust security.
+          - Enabled high-performance AI/ML workloads with focus on container security, image scanning, and workload optimization — directly relevant to Google TPU/GPU environments.    
+      - company: Qomplx
+        position: Sr. DevOps Engineer 
+        start_date: '2016-10'
+        end_date: '2021-12'
+        location: Tysons, VA, USA
+        highlights:
+          - Automated secure cluster provisioning and management of Kubernetes and Mesosphere DC/OS platforms across AWS and GCP using Terraform IaC, including end-to-end configuration, secrets management with HashiCorp Vault, and compliance controls.
+          - Developed Docker containerization strategies and migrated legacy applications to Kubernetes platforms, focusing on security best practices, observability, high availability, and multi-environment scalability.
+          - Leveraged AWS and GCP services (EC2, VPC, IAM, CloudTrail, Cloud Logging, SageMaker) to build compliant, secure environments with integrated monitoring (CloudWatch/CloudTrail) and MLOps readiness.
+          - Scripted infrastructure automation using Terraform, Ansible, and Python, incorporating Apache Kafka, RabbitMQ, and Apache Spark for real-time data workloads in regulated settings.
+          - Standardized deployment patterns and DevOps best practices across engineering teams to support repeatable, auditable platform deployments.
+          - Implemented secrets management, compliance controls, and security automation in regulated environments. 
+      - company: Rean Cloud
+        position: Cloud DevOps Engineer
+        start_date: '2016-04'
+        end_date: '2016-08'
+        location: Herndon, VA, USA
+        highlights:
+          - Managed CI/CD pipelines on AWS using Jenkins, CodeDeploy, and CodeCommit for continuous integration and delivery of cloud-native applications.
+          - Automated cloud migrations and patch management with Terraform and CloudFormation, ensuring compliance with HIPAA and FINRA requirements.
+          - Provisioned compliant, auditable infrastructure using CloudFormation and Ansible for regulated customer workloads.
+          - Implemented JFrog Artifactory for artifact management and package deployments in secure repositories, improving software supply chain governance.
+      - company: InCNTRE, Indiana University
+        position: SDN/DevOps Engineer
+        start_date: '2013-09'
+        end_date: '2015-12'
+        location: Indianapolis, IN, USA
+        highlights:
+          - Developed Python-based test automation scripts for OpenFlow protocols, supporting continuous testing and validation of SDN switches.
+          - Deployed Puppet for configuration management and infrastructure automation across networked lab environments.
+          - Installed and maintained multi-node OpenStack infrastructure to support scalable research and lab environments.
+          - Developed conformance test cases for OpenFlow protocol (1.0 and 1.3) and produced technical reports for vendors (NEC, HP) on switch conformance.
+    education:
+      - institution: Indiana University Purdue University Indianapolis
+        area: Electrical and Computer Engineering
+        degree: Master of Science
+        start_date: '2013-08'
+        end_date: '2015-12'
+        location: Indianapolis, IN, USA
+    skills:
+      - label: Cloud Platforms
+        details: Google Cloud Platform (GKE, Compute Engine, VPC, IAM, Cloud Logging, SageMaker), AWS, Azure
+      - label: Infrastructure as Code (IaC)
+        details: Terraform, Ansible, CloudFormation, Helm, Kustomize
+      - label: Kubernetes & Container Platforms
+        details: GKE, EKS, AKS, Docker, ArgoCD, Istio, Network Policies
+      - label: AI/ML Infrastructure
+        details: GPU Scheduling, MLOps pipelines, PyTorch/TensorFlow-ready clusters
+      - label: Programming & Scripting
+        details: Python, Bash, Golang, Ruby, Shell Scripting, Git 
+      - label: Databases & Data Infrastructure
+        details: PostgreSQL, MySQL, SQL, Amazon RDS, Azure SQL, Apache Kafka, RabbitMQ, Apache Spark
+      - label: Logging/Monitoring/Alerting
+        details: Grafana, Kibana, ELK Stack, Splunk, Prometheus, CloudWatch, CloudTrail 
+      - label: DevSecOps & Security
+        details: HashiCorp Vault, Secure CI/CD Integration, Automated Security Testing, OWASP Best Practices, Secure Deployments.
+      - label: Microservices & APIs
+        details: Microservices Architecture, RESTful APIs, API Gateway, Service Mesh (Istio)
+      - label: Repository & Service Management
+        details: Bitbucket, GitHub, GitLab, JFrog Artifactory, Consul, Zookeeper
+      - label: Operating Systems
+        details: Linux (Red Hat, CentOS, Ubuntu), Windows
+      - label: Network Protocols & Services
+        details: OpenFlow (1.0, 1.3), TCP/IP, RIP, OSPF, EIGRP
+      - label: Messaging & Data
+        details: Apache Kafka, RabbitMQ, Apache Spark, PostgreSQL, MySQL, Amazon RDS
+      - label: Solution Architecture
+        details: Scalable/Modular Design, Performance Tuning, Technical Documentation, Knowledge Transfer
+      - label: Other
+        details: On-call support, performance tuning, technical documentation, knowledge transfer, scalable/modular architecture design
+
+design:
+  theme: engineeringresumes
+
+locale:
+  language: en

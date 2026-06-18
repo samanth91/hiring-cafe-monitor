@@ -1,0 +1,11 @@
+.venv
+__pycache__
+*.pyc
+.git
+data/
+logs/
+*.db
+.env
+.DS_Store
+com.hiringcafe.monitor.plist
+install.sh

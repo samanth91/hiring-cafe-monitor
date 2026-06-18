@@ -1,0 +1,12 @@
+{
+  "first_name": "Your",
+  "last_name": "Name",
+  "email": "you@example.com",
+  "phone": "+1-555-555-5555",
+  "linkedin_url": "https://www.linkedin.com/in/yourprofile",
+  "github_url": "https://github.com/yourhandle",
+  "website_url": "",
+  "resume_path": "/absolute/path/to/your-resume.pdf",
+  "cover_letter_path": "/absolute/path/to/cover-letter.pdf",
+  "cover_letter_text": "Dear Hiring Manager,\n\nI am excited to apply for this role...\n\nBest regards,\nYour Name"
+}

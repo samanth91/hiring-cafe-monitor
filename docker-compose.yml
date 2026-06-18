@@ -1,0 +1,60 @@
+# Cross-platform: works on macOS, Linux, and Windows (Docker Desktop).
+# Quick start:  docker compose up api -d
+# API docs:     http://localhost:8080/docs
+
+x-app-common: &app-common
+  image: hiring-cafe-monitor:latest
+  build: .
+  volumes:
+    - ./data:/data
+    - ./resume:/resume
+  environment: &app-env
+    HCM_DATA_DIR: /data
+    HCM_CONFIG: /data/config.json
+    HCM_PROFILE: /data/profile.json
+    HCM_DB: /data/jobs.db
+    HCM_RESUME_DIR: /resume
+    HCM_DISABLE_MACOS_NOTIFY: "true"
+
+services:
+  api:
+    <<: *app-common
+    container_name: hiring-cafe-api
+    ports:
+      - "${HCM_API_PORT:-8080}:8080"
+    environment:
+      <<: *app-env
+      HCM_API_HOST: 0.0.0.0
+      HCM_API_PORT: "8080"
+      HCM_API_KEY: ${HCM_API_KEY:-}
+    command: ["serve"]
+    restart: unless-stopped
+    init: true
+    shm_size: "2gb"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  monitor:
+    <<: *app-common
+    container_name: hiring-cafe-monitor
+    restart: unless-stopped
+    command: ["schedule"]
+
+  init:
+    <<: *app-common
+    profiles: ["tools"]
+    command: ["init"]
+
+  run-once:
+    <<: *app-common
+    profiles: ["tools"]
+    command: ["run"]
+
+  pipeline:
+    <<: *app-common
+    profiles: ["tools"]
+    command: ["pipeline"]

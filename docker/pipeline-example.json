@@ -1,0 +1,25 @@
+{
+  "search_url": "https://hiring.cafe/?searchState=%7B%22searchQuery%22%3A%22DevOps%20Kubernetes%22%2C%22dateFetchedPastNDays%22%3A2%2C%22securityClearances%22%3A%5B%22None%22%5D%7D",
+  "config": {
+    "apply": {
+      "enabled": true,
+      "dry_run": false,
+      "headless": true
+    }
+  },
+  "external_jobs": [
+    {
+      "url": "https://careers.marriott.com/systems-engineer-site-reliability-engineering/job/57AA5B2E8989516A2EB4C05C97828843",
+      "company": "Marriott International",
+      "title": "Systems Engineer – Site Reliability Engineering"
+    }
+  ],
+  "steps": {
+    "fetch": true,
+    "notify": false,
+    "prepare_resumes": true,
+    "prepare_all_jobs": true,
+    "apply": true,
+    "external_jobs": true
+  }
+}

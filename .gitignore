@@ -1,0 +1,42 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Local config (commit *.example.json only)
+config.json
+profile.json
+data/*
+!data/.gitkeep
+
+# Runtime state
+data/jobs.db
+data/resumes/
+data/screenshots/
+data/logs/
+logs/
+*.db
+
+# Personal resume YAMLs (templates are in resume-templates/)
+resume/
+
+# Secrets
+.env
+*.pem
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Docker export
+hiring-cafe-monitor.tar
+
+# macOS scheduler
+com.hiringcafe.monitor.plist
+

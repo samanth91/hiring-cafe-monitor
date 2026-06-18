@@ -1,0 +1,114 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.5/schema.json
+cv:
+  name: Samanth Nagulapally
+  location: Reston, VA, USA (Open to Relocation)
+  email: samanth_nagulapally@outlook.com
+  phone: '+1-704-807-4241'
+  headline: Senior DevOps Engineer | AWS | IaC | Kubernetes
+  sections:
+    summary:
+      - Principal-level Site Reliability Engineer with 10+ years of experience designing, deploying, and operating highly available, large-scale cloud infrastructure in regulated financial environments (FINRA/HIPAA compliant). 
+      - Expert in EKS Kubernetes platforms, Terraform IaC, Python automation, observability (Prometheus, Grafana, Splunk, CloudWatch), incident/problem/change management, root cause analysis, and on-call support for mission-critical production systems. 
+      - Proven in reducing MTTD/MTTR, driving automation, and delivering resilient microservices architectures at Freddie Mac and other enterprises. Strong track record leading cross-functional teams in AWS multi-account environments.
+    experience:
+      - company: ITRysources (Client FreddieMac)
+        position: Sr. Platform Engineer 
+        start_date: '2023-02'
+        end_date: present
+        location: McLean, VA, USA
+        highlights:
+          - Designed, provisioned, and maintained secure, scalable enterprise EKS Kubernetes container platforms using Terraform across multi-account AWS environments, ensuring high availability, fault tolerance, and compliance for mission-critical financial applications.
+          - Led implementation of Kubernetes security and networking controls (RBAC, Workload Identity, Network Policies, Pod Security Standards, OPA/Gatekeeper Policy-as-Code), supporting zero-trust microservices architectures.
+          - Provided production on-call support, technical leadership in change/incident/problem management, capacity planning, root cause analysis, and enterprise disaster recovery, reducing mean time to detect (MTTD) and recover (MTTR) through proactive measures.
+          - Built comprehensive observability and monitoring solutions using Prometheus, Grafana, CloudWatch, Splunk, and related tools for logs, metrics, infrastructure, and dashboards, enabling real-time visibility and alerting in large-scale EKS environments.
+          - Automated infrastructure deployment, CI/CD pipelines (Jenkins, GitHub Actions, ArgoCD GitOps), and management with Ansible, HashiCorp Vault for secrets, and Python/shell scripting for security/compliance enforcement.
+      - company: Asurion 
+        position: Software Engineer 3 / Platform Engineer
+        start_date: '2022-01'
+        end_date: '2023-02'
+        location: Herndon, VA, USA
+        highlights:
+          - Architected and supported large-scale Kubernetes platforms with advanced networking (Ingress Controllers, load balancing, Network Policies) and dynamic routing for high-availability production workloads.
+          - Provisioned and maintained secure Linux/AWS infrastructure using Terraform and Ansible; automated patching, vulnerability management, upgrades, and rehydration processes.
+          - Integrated DevSecOps practices into CI/CD pipelines using Python and shell scripting, enhancing security and compliance in regulated environments.
+      - company: Kubernetes GPU Lab for Machine Learning Operations (Personal / Research Project)
+        position: Platform Engineer
+        start_date: '2025-01'
+        end_date: present
+        location: Herndon, VA, USA
+        highlights:
+          - Architected resilient, secure GPU-accelerated Kubernetes infrastructure using Terraform, Ansible, and Helm for high-performance ML workloads.
+          - Implemented monitoring, zero-trust security, and GitOps pipelines supporting scalable, fault-tolerant distributed systems.
+      - company: Qomplx
+        position: Sr. DevOps Engineer 
+        start_date: '2016-10'
+        end_date: '2021-12'
+        location: Tysons, VA, USA
+        highlights:
+          - Automated provisioning and management of Kubernetes/container platforms across AWS/GCP using Terraform IaC, including VPC, IAM, EC2, S3, CloudWatch/CloudTrail, secrets management, and Cloud Logging.
+          - Migrated legacy applications to containerized microservices environments with focus on high availability, observability, scalability, security, and real-time data workloads (Kafka/Spark).
+          - Standardized infrastructure patterns, DevOps practices, and repeatable deployments across engineering teams in regulated settings.
+      - company: Rean Cloud
+        position: Cloud DevOps Engineer
+        start_date: '2016-04'
+        end_date: '2016-08'
+        location: Herndon, VA, USA
+        highlights:
+          - Managed CI/CD pipelines on AWS using Jenkins, CodeDeploy, and CodeCommit for continuous integration and delivery of cloud-native applications.
+          - Automated cloud migrations and patch management with Terraform and CloudFormation, ensuring compliance with HIPAA and FINRA requirements.
+          - Provisioned compliant, auditable infrastructure using CloudFormation and Ansible for regulated customer workloads.
+          - Implemented JFrog Artifactory for artifact management and package deployments in secure repositories, improving software supply chain governance.
+      - company: InCNTRE, Indiana University
+        position: SDN/DevOps Engineer
+        start_date: '2013-09'
+        end_date: '2015-12'
+        location: Indianapolis, IN, USA
+        highlights:
+          - Developed Python-based test automation scripts for OpenFlow protocols, supporting continuous testing and validation of SDN switches.
+          - Deployed Puppet for configuration management and infrastructure automation across networked lab environments.
+          - Installed and maintained multi-node OpenStack infrastructure to support scalable research and lab environments.
+          - Developed conformance test cases for OpenFlow protocol (1.0 and 1.3) and produced technical reports for vendors (NEC, HP) on switch conformance.
+    education:
+      - institution: Indiana University Purdue University Indianapolis
+        area: Electrical and Computer Engineering
+        degree: Master of Science
+        start_date: '2013-08'
+        end_date: '2015-12'
+        location: Indianapolis, IN, USA
+    skills:
+      - label: Cloud & Infrastructure
+        details: AWS (VPC, EC2, IAM, CloudWatch), Google Cloud Platform (GCP), Hybrid/Multi-Cloud, Linux (Red Hat, Ubuntu), Enterprise Networking
+      - label: Infrastructure as Code (IaC)
+        details: Terraform, Ansible, CloudFormation, Helm, Kustomize
+      - label: Containers & Orchestration
+        details: Kubernetes (EKS, GKE), OpenShift, Docker, Network Policies, Mesosphere DC/OS
+      - label: Kubernetes Security & Compliance
+        details: RBAC, Workload Identity, Network Policies, Pod Security Standards, OPA/Gatekeeper, Image Scanning, Vulnerability Management, CIS Benchmarks, Zero Trust, Service Mesh
+      - label: Programming & Scripting
+        details: Python, Bash, Golang, Ruby, Shell Scripting, Git 
+      - label: Databases & Data Infrastructure
+        details: PostgreSQL, MySQL, SQL, Amazon RDS, Azure SQL, Apache Kafka, RabbitMQ, Apache Spark
+      - label: Logging/Monitoring/Alerting
+        details: Grafana, Kibana, ELK Stack, Splunk, Prometheus, CloudWatch, CloudTrail 
+      - label: DevSecOps & Security
+        details: HashiCorp Vault, Secure CI/CD Integration, Automated Security Testing, OWASP Best Practices, Secure Deployments.
+      - label: Microservices & APIs
+        details: Microservices Architecture, RESTful APIs, API Gateway.
+      - label: Repository & Service Management
+        details: Bitbucket, GitHub, GitLab, JFrog Artifactory, Consul, Zookeeper
+      - label: Operating Systems
+        details: Linux (Red Hat, CentOS, Ubuntu), Windows
+      - label: Network Protocols & Services
+        details: OpenFlow (1.0, 1.3), TCP/IP, RIP, OSPF, EIGRP
+      - label: Messaging & Data
+        details: Apache Kafka, RabbitMQ, Apache Spark, PostgreSQL, MySQL, Amazon RDS
+      - label: Solution Architecture
+        details: Scalable/Modular Design, Performance Tuning, Technical Documentation, Knowledge Transfer
+      - label: Other
+        details: On-call support, performance tuning, technical documentation, knowledge transfer, scalable/modular architecture design
+
+design:
+  theme: engineeringresumes
+
+locale:
+  language: en
